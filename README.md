@@ -12,3 +12,5 @@ Help, news and questions on Discord: https://discord.com/invite/msnaz7Kev7
 ### License :
 Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)  
 https://creativecommons.org/licenses/by-nc-sa/4.0/
+### Crédits / Credits :
+Logos système de / System logos from [ckau-book-PixN](https://github.com/PixelNostalgia/Ckau-book-PixN) by CkauNui & Pixel Nostalgia (CC BY-NC-SA 4.0) : arcadepc, c64gs, exaarcadia, igtslots, namco11, namco3xx, segaer, segare, segarw, unis.
