@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Lower-cost companion to Sega's RingEdge board, used for games such as Let's Go Island.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Lower-cost companion to Sega's RingEdge board, used for games such as Let's Go Island.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Version économique de la carte RingEdge de Sega, utilisée pour des jeux comme Let's Go Island.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Versión económica de la placa RingEdge de Sega, usada para juegos como Let's Go Island.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Sega RingWide</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Sega</text>
+		</text>
+	</view>
+</theme>

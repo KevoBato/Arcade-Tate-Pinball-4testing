@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>A two-pane file manager for browsing and managing files on this system.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>A two-pane file manager for browsing and managing files on this system.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Gestionnaire de fichiers à deux panneaux pour parcourir et gérer les fichiers de ce système.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Gestor de archivos de dos paneles para explorar y gestionar los archivos de este sistema.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>OD-Commander</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Port</text>
+		</text>
+	</view>
+</theme>

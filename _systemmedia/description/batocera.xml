@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Tools and scripts to configure, update and maintain this Batocera arcade setup.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Tools and scripts to configure, update and maintain this Batocera arcade setup.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Outils et scripts pour configurer, mettre à jour et entretenir cette borne Batocera.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Herramientas y scripts para configurar, actualizar y mantener esta máquina Batocera.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Batocera Config</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>RGS Team</text>
+		</text>
+	</view>
+</theme>

@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Modern arcade games that run on PC hardware, from many manufacturers, launched here through Windows compatibility layers.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Modern arcade games that run on PC hardware, from many manufacturers, launched here through Windows compatibility layers.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Jeux d'arcade modernes tournant sur du matériel PC, de nombreux fabricants, lancés ici via des couches de compatibilité Windows.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Juegos arcade modernos que funcionan sobre hardware de PC, de muchos fabricantes, lanzados aquí mediante capas de compatibilidad con Windows.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Arcade PC</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Various</text>
+		</text>
+	</view>
+</theme>

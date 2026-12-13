@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Taito's network service that delivered arcade games digitally to Type X2 cabinets, used for titles such as The King of Fighters XIII and BlazBlue.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Taito's network service that delivered arcade games digitally to Type X2 cabinets, used for titles such as The King of Fighters XIII and BlazBlue.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Service en réseau de Taito qui distribuait les jeux d'arcade en numérique sur les bornes Type X2, utilisé pour des titres comme The King of Fighters XIII et BlazBlue.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Servicio en red de Taito que distribuía juegos arcade de forma digital a máquinas Type X2, usado para títulos como The King of Fighters XIII y BlazBlue.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>NESiCAxLive</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Taito</text>
+		</text>
+	</view>
+</theme>

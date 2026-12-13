@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Chinese manufacturer of arcade, redemption and amusement machines.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Chinese manufacturer of arcade, redemption and amusement machines.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Fabricant chinois de bornes d'arcade, de jeux à tickets et de machines de divertissement.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Fabricante chino de máquinas arcade, de redención y de entretenimiento.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>UNIS</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>UNIS Technology</text>
+		</text>
+	</view>
+</theme>

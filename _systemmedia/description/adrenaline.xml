@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Canadian maker of PC-based arcade video and redemption games, including Drakons: Realm Keepers.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Canadian maker of PC-based arcade video and redemption games, including Drakons: Realm Keepers.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Fabricant canadien de jeux d'arcade et de jeux à tickets sur base PC, dont Drakons: Realm Keepers.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Fabricante canadiense de juegos arcade y de redención basados en PC, como Drakons: Realm Keepers.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Adrenaline Amusements</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Adrenaline Amusements</text>
+		</text>
+	</view>
+</theme>

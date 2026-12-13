@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>PC-based arcade board from Sega, successor to the RingEdge family.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>PC-based arcade board from Sega, successor to the RingEdge family.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Carte d'arcade sur base PC de Sega, qui succède à la famille RingEdge.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Placa arcade basada en PC de Sega, sucesora de la familia RingEdge.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Sega Nu</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Sega</text>
+		</text>
+	</view>
+</theme>

@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Arcade board based on the original PlayStation hardware. It ran Tekken, Tekken 2 and Soul Edge.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Arcade board based on the original PlayStation hardware. It ran Tekken, Tekken 2 and Soul Edge.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Carte d'arcade basée sur le matériel de la première PlayStation. Elle a fait tourner Tekken, Tekken 2 et Soul Edge.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Placa arcade basada en el hardware de la primera PlayStation. En ella funcionaron Tekken, Tekken 2 y Soul Edge.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Namco System 11</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>1994</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Namco</text>
+		</text>
+	</view>
+</theme>

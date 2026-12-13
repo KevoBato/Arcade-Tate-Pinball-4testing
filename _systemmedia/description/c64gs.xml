@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>A cartridge-only games console built from Commodore 64 hardware, sold mainly in Europe.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>A cartridge-only games console built from Commodore 64 hardware, sold mainly in Europe.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Console de jeux à cartouches construite à partir du matériel du Commodore 64, vendue surtout en Europe.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Consola de cartuchos construida a partir del hardware del Commodore 64, vendida sobre todo en Europa.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Commodore 64 Games System</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>1990</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Commodore</text>
+		</text>
+	</view>
+</theme>

@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Sony's fourth home console, successor to the PlayStation 3.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Sony's fourth home console, successor to the PlayStation 3.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Quatrième console de salon de Sony, successeur de la PlayStation 3.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Cuarta consola de sobremesa de Sony, sucesora de PlayStation 3.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>PlayStation 4</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>2013</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Sony</text>
+		</text>
+	</view>
+</theme>

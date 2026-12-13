@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Arcade boards based on PlayStation 3 hardware. They ran Tekken 6 and Tekken Tag Tournament 2.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Arcade boards based on PlayStation 3 hardware. They ran Tekken 6 and Tekken Tag Tournament 2.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Cartes d'arcade basées sur le matériel de la PlayStation 3. Elles ont fait tourner Tekken 6 et Tekken Tag Tournament 2.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Placas arcade basadas en el hardware de PlayStation 3. En ellas funcionaron Tekken 6 y Tekken Tag Tournament 2.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Namco System 357/369</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>2007</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Namco</text>
+		</text>
+	</view>
+</theme>

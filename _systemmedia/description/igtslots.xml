@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Slot machines (fruit machines) from IGT, one of the largest makers of casino gaming machines.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Slot machines (fruit machines) from IGT, one of the largest makers of casino gaming machines.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Machines à sous d'IGT, l'un des plus grands fabricants de machines de casino.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Máquinas tragaperras de IGT, uno de los mayores fabricantes de máquinas de casino.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>IGT Slots</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>International Game Technology</text>
+		</text>
+	</view>
+</theme>

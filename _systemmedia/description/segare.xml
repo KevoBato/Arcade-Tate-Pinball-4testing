@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>PC-based arcade board from Sega, used for Border Break and later Initial D Arcade Stage games.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>PC-based arcade board from Sega, used for Border Break and later Initial D Arcade Stage games.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Carte d'arcade sur base PC de Sega, utilisée pour Border Break et les derniers Initial D Arcade Stage.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Placa arcade basada en PC de Sega, usada para Border Break y los últimos Initial D Arcade Stage.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Sega RingEdge</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>2009</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Sega</text>
+		</text>
+	</view>
+</theme>

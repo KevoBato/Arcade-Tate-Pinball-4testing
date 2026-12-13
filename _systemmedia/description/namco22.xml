@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Namco's high-end 3D arcade board with texture-mapped polygons. It powered Ridge Racer, Rave Racer, Alpine Racer and Time Crisis.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Namco's high-end 3D arcade board with texture-mapped polygons. It powered Ridge Racer, Rave Racer, Alpine Racer and Time Crisis.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Carte d'arcade 3D haut de gamme de Namco, avec polygones texturés. Elle a fait tourner Ridge Racer, Rave Racer, Alpine Racer et Time Crisis.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Placa arcade 3D de gama alta de Namco, con polígonos texturizados. Movió Ridge Racer, Rave Racer, Alpine Racer y Time Crisis.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Namco System 22</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>1993</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Namco</text>
+		</text>
+	</view>
+</theme>

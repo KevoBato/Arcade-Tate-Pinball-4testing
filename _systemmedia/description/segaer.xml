@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>High-end PC-based arcade board from Sega, used for Sega Rally 3.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>High-end PC-based arcade board from Sega, used for Sega Rally 3.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Carte d'arcade haut de gamme sur base PC de Sega, utilisée pour Sega Rally 3.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Placa arcade de gama alta basada en PC de Sega, usada para Sega Rally 3.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Sega Europa-R</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>2008</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Sega</text>
+		</text>
+	</view>
+</theme>

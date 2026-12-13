@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>American arcade maker founded by Eugene Jarvis. Known for The Fast and the Furious, Big Buck Hunter and Cruis'n Blast.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>American arcade maker founded by Eugene Jarvis. Known for The Fast and the Furious, Big Buck Hunter and Cruis'n Blast.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Fabricant américain de jeux d'arcade fondé par Eugene Jarvis. Connu pour The Fast and the Furious, Big Buck Hunter et Cruis'n Blast.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Fabricante estadounidense de arcades fundado por Eugene Jarvis. Conocido por The Fast and the Furious, Big Buck Hunter y Cruis'n Blast.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Raw Thrills</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>2001</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Raw Thrills</text>
+		</text>
+	</view>
+</theme>

@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>PC-based arcade platform from Bandai Namco. It ran Tekken 7 and Pokkén Tournament.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>PC-based arcade platform from Bandai Namco. It ran Tekken 7 and Pokkén Tournament.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Plateforme d'arcade sur base PC de Bandai Namco. Elle a fait tourner Tekken 7 et Pokkén Tournament.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Plataforma arcade basada en PC de Bandai Namco. En ella funcionaron Tekken 7 y Pokkén Tournament.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Namco System ES3</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Bandai Namco</text>
+		</text>
+	</view>
+</theme>

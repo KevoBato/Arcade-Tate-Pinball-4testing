@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>A PC-based arcade platform from Japan using swappable game cartridges. It brought new arcade releases, many of them shoot 'em ups and fighting games.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>A PC-based arcade platform from Japan using swappable game cartridges. It brought new arcade releases, many of them shoot 'em ups and fighting games.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Plateforme d'arcade japonaise sur base PC avec cartouches de jeu interchangeables. Elle a accueilli de nouvelles sorties arcade, dont beaucoup de shoot 'em up et de jeux de combat.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Plataforma arcade japonesa basada en PC con cartuchos de juego intercambiables. Acogió nuevos lanzamientos arcade, muchos de ellos shoot 'em ups y juegos de lucha.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>exA-Arcadia</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text>2018</text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>exA-Arcadia</text>
+		</text>
+	</view>
+</theme>

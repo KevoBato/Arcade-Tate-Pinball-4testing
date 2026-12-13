@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Videos recorded on this system.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Videos recorded on this system.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Vidéos enregistrées sur ce système.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Vídeos grabados en este sistema.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Recordings</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Batocera</text>
+		</text>
+	</view>
+</theme>

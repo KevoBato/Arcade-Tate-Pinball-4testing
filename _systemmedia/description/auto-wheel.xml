@@ -1,0 +1,33 @@
+<theme>
+	<formatVersion>4</formatVersion>
+
+	<view name="system">
+		<text name="info1" extra="true">
+			<text>Driving games that can be played with a steering wheel.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="EN">
+			<text>Driving games that can be played with a steering wheel.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="FR">
+			<text>Jeux de conduite jouables avec un volant.</text>
+		</text>
+
+		<text name="info1" extra="true" lang="ES">
+			<text>Juegos de conducción que se pueden jugar con volante.</text>
+		</text>
+
+		<text name="info2" extra="true">
+			<text>Wheel Games</text>
+		</text>
+
+		<text name="info3" extra="true">
+			<text></text>
+		</text>
+
+		<text name="info4" extra="true">
+			<text>Collection</text>
+		</text>
+	</view>
+</theme>
