@@ -34,9 +34,9 @@
 		</image>
 		<!-- Logo du système dans l'aile gauche -->
 		<image name="systlogowing" extra="true">
-			<path>firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
-			<path region="jp">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-jp.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
-			<path region="us">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-us.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
+			<path>firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
+			<path region="jp">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-jp.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
+			<path region="us">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-us.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
 			<pos>0.18 0.055</pos>
 			<origin>0.5 0.5</origin>
 			<maxSize>0.3 0.08</maxSize>
@@ -302,21 +302,21 @@ Más jugado : {binding:mostPlayed}
 						</storyboard>
 					</image>
 					<image name="shadowlogo" pos="0.5" origin="0.5" maxSize="0.7" linearSmooth="true">
-						<path>firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
-						<path region="jp">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-jp.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
-						<path region="us">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-us.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
+						<path>firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
+						<path region="jp">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-jp.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
+						<path region="us">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-us.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
 						<padding>3 3 -3 -3</padding>
 						<color>000000</color>
 						<zIndex>5</zIndex>
 					</image>
 					<image name="logo" extra="true" pos="0.5" origin="0.5" maxSize="0.7" linearSmooth="true">
-						<path>firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
-						<path region="jp">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-jp.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
-						<path region="us">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-us.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</path>
+						<path>firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
+						<path region="jp">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-jp.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
+						<path region="us">firstfile("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + "-us.png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png","${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</path>
 						<zIndex>6</zIndex>
 					</image>
 					<text name="ifnologosyst">
-						<visible>!exists("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png")</visible>
+						<visible>!exists("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".png") &amp;&amp; !exists("${themePath}/_systemmedia/_logosyst/clearlogos/" + {system:theme} + ".svg")</visible>
 						<text>{system:fullName}</text>
 						<fontPath>${nesica}/impact.ttf</fontPath>
 						<color>ffffff</color>
