@@ -50,6 +50,7 @@
 		<include name="flipperrail" displayName="${systviewflipperrail}">${themePath}/_viewsyst/flipperrail.xml</include>
 		<include name="flipperbatteurs" displayName="${systviewflipperbatteurs}">${themePath}/_viewsyst/flipperbatteurs.xml</include>
 		<include name="flipperdmd" displayName="${systviewflipperdmd}">${themePath}/_viewsyst/flipperdmd.xml</include>
+		<include name="flippermedaillons" displayName="${systviewflippermedaillons}">${themePath}/_viewsyst/flippermedaillons.xml</include>
 		<include name="nesicaxlive" displayName="${systviewnesica}">${themePath}/_viewsyst/nesicaxlive.xml</include>
 	</subset>
 	<!-- ################################################################################# -->
