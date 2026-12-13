@@ -24,10 +24,12 @@
 		<!-- list of system views -->
 		<systlist>View for system list</systlist>
 		<systviewnesica>Attract - NESiCAxLive</systviewnesica>
+		<systviewnesicatate>Attract - NESiCAxLive Vertical (TATE)</systviewnesicatate>
 		<viewbasicgrid>Basic: Basic grid view</viewbasicgrid>
 		<viewchoicecoinops>Customizable: RFE coinops</viewchoicecoinops>
 		<viewchoice.hyperbat>Customizable: HS Hyperbat</viewchoice.hyperbat>
 		<nesicaxlive1>Simple: Arcade NESiCAxLive 1</nesicaxlive1>
+		<nesicaxlivetate>Simple: Arcade NESiCAxLive Vertical (TATE)</nesicaxlivetate>
 		<nesicaxlive2>Simple: Arcade NESiCAxLive 2</nesicaxlive2>
 		<!-- Fanart suffix -->
 		<packcustombuild>SCRAPE - Fanart structure</packcustombuild>

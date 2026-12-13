@@ -44,6 +44,7 @@
 		<include name="desactive" displayName="${desactive}"/>
 	</subset>
 	<subset name="systemview" displayName="${systlist}">
+		<include name="nesicaxlivetate" displayName="${systviewnesicatate}">${themePath}/_viewsyst/nesicaxlivetate.xml</include>
 		<include name="nesicaxlive" displayName="${systviewnesica}">${themePath}/_viewsyst/nesicaxlive.xml</include>
 	</subset>
 	<!-- ################################################################################# -->
@@ -106,7 +107,7 @@
 		<include name="fanartcustom" displayName="${fanartsystcustom}">${themePath}/_viewsystoption/sl-commun/fanartsyst.xml</include>
 	</subset>
 	<!-- Affichage du nombre de jeux -->
-	<subset name="nbrjeuxcops1" ifSubset="systemview:coinopsnext1|coinopsnext2|copscurve|hyperspin|zspin|nesicaxlive" displayName="${systviewtotal}">
+	<subset name="nbrjeuxcops1" ifSubset="systemview:coinopsnext1|coinopsnext2|copscurve|hyperspin|zspin|nesicaxlive|nesicaxlivetate" displayName="${systviewtotal}">
 		<include name="nbrjeux" displayName="${yes}">${themePath}/_viewsystoption/sl-commun/nbrejeux.xml</include>
 		<include name="desactive" displayName="${no}">${themePath}/_viewsystoption/sl-commun/nbrejeux.xml</include>
 	</subset>

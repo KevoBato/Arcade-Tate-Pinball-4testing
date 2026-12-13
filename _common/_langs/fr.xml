@@ -31,6 +31,7 @@
 		<!-- liste des vues systemes -->
 		<systlist>Vue pour la liste des systèmes</systlist>
 		<systviewnesica>Attract - NESiCAxLive (Pas finis)</systviewnesica>
+		<systviewnesicatate>Attract - NESiCAxLive Vertical (TATE)</systviewnesicatate>
 		<viewbasicgrid>Basic : Vue grille basique</viewbasicgrid>
 		<viewchoicecoinops>Customisable : RFE coinops</viewchoicecoinops>
 		<viewchoice.hyperbat>Customisable : HS Hyperbat</viewchoice.hyperbat>
