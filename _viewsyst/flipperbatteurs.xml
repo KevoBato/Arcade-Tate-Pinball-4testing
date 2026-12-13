@@ -5,7 +5,7 @@
 <theme>
 	<formatVersion>7</formatVersion>
 	<include>${themePath}/_systemmedia/description/${system.theme}.xml</include>
-	<view name="system">
+	<view name="system" extraTransition="fade" extraTransitionSpeed="250">
 		<image name="fanartflix" extra="true">
 			<visible>false</visible>
 		</image>
@@ -48,7 +48,7 @@
 			<origin>0.5 0.5</origin>
 			<maxSize>0.9444 0.6833</maxSize>
 		</video>
-		<image name="cadre" extra="true">
+		<image name="cadre" extra="static">
 			<path>${themePath}/_viewgame/flipperbatteurs/cadre.png</path>
 			<pos>0 0</pos>
 			<size>1 1</size>
@@ -238,7 +238,7 @@
 				</image>
 			</itemTemplate>
 		</carousel>
-		<text name="infostitre" extra="true">
+		<text name="infostitre" extra="static">
 			<text>INFOS</text>
 			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
 			<fontSize>0.024</fontSize>
@@ -252,7 +252,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>50</zIndex>
 		</text>
-		<text name="statstitre" extra="true">
+		<text name="statstitre" extra="static">
 			<text>STATS</text>
 			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
 			<fontSize>0.024</fontSize>
@@ -266,7 +266,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>50</zIndex>
 		</text>
-		<text name="joueurslib" extra="true">
+		<text name="joueurslib" extra="static">
 			<text>Games</text>
 			<text lang="fr">Jeux</text>
 			<text lang="es">Juegos</text>
@@ -296,7 +296,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>50</zIndex>
 		</text>
-		<text name="jouelib" extra="true">
+		<text name="jouelib" extra="static">
 			<text>Played</text>
 			<text lang="fr">Joués</text>
 			<text lang="es">Jugados</text>
@@ -326,7 +326,7 @@
 			<zIndex>50</zIndex>
 			<pos>0.3519 0.975</pos>
 		</text>
-		<text name="tempslib" extra="true">
+		<text name="tempslib" extra="static">
 			<text>Favorites</text>
 			<text lang="fr">Favoris</text>
 			<text lang="es">Favoritos</text>
@@ -356,7 +356,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>50</zIndex>
 		</text>
-		<text name="dernlib" extra="true">
+		<text name="dernlib" extra="static">
 			<text>${statsderniere}</text>
 			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
 			<fontSize>0.021</fontSize>
@@ -384,7 +384,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>50</zIndex>
 		</text>
-		<image name="flippergauche" extra="true">
+		<image name="flippergauche" extra="static">
 			<path>${themePath}/_viewgame/flipperbatteurs/flipper_gauche.png</path>
 			<pos>0.4074 0.9542</pos>
 			<origin>0.161 0.5</origin>
@@ -408,7 +408,7 @@
 			</storyboard>
 			<zIndex>45</zIndex>
 		</image>
-		<image name="flipperdroit" extra="true">
+		<image name="flipperdroit" extra="static">
 			<path>${themePath}/_viewgame/flipperbatteurs/flipper_droit.png</path>
 			<pos>0.5926 0.9542</pos>
 			<origin>0.839 0.5</origin>
@@ -432,7 +432,7 @@
 			</storyboard>
 			<zIndex>45</zIndex>
 		</image>
-		<image name="minibille" extra="true">
+		<image name="minibille" extra="static">
 			<path>${themePath}/_viewgame/flipperrail/bille.png</path>
 			<pos>0.5 0.9385</pos>
 			<origin>0.5 0.5</origin>
@@ -456,25 +456,25 @@
 			</storyboard>
 			<zIndex>44</zIndex>
 		</image>
-		<image name="bordgauche" extra="true">
+		<image name="bordgauche" extra="static">
 			<path>${themePath}/_viewgame/flipperbatteurs/bord_gauche.png</path>
 			<pos>0 0.751</pos>
 			<size>0.1852 0.1562</size>
 			<zIndex>41</zIndex>
 		</image>
-		<image name="borddroit" extra="true">
+		<image name="borddroit" extra="static">
 			<path>${themePath}/_viewgame/flipperbatteurs/bord_droit.png</path>
 			<pos>0.8148 0.751</pos>
 			<size>0.1852 0.1562</size>
 			<zIndex>41</zIndex>
 		</image>
-		<image name="flechegauche" extra="true">
+		<image name="flechegauche" extra="static">
 			<path>${themePath}/_viewgame/flipperbatteurs/fleche_gauche.png</path>
 			<pos>0.0148 0.8333</pos>
 			<size>0.037 0.0333</size>
 			<zIndex>42</zIndex>
 		</image>
-		<image name="flechedroite" extra="true">
+		<image name="flechedroite" extra="static">
 			<path>${themePath}/_viewgame/flipperbatteurs/fleche_droite.png</path>
 			<pos>0.9481 0.8333</pos>
 			<size>0.037 0.0333</size>

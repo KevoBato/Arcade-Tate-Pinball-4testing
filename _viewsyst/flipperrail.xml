@@ -5,7 +5,7 @@
 <theme>
 	<formatVersion>7</formatVersion>
 	<include>${themePath}/_systemmedia/description/${system.theme}.xml</include>
-	<view name="system">
+	<view name="system" extraTransition="fade" extraTransitionSpeed="250">
 		<image name="fanartflix" extra="true">
 			<visible>false</visible>
 		</image>
@@ -30,7 +30,7 @@
 		<text name="info5" extra="true">
 			<visible>false</visible>
 		</text>
-		<image name="fondflipper" extra="true">
+		<image name="fondflipper" extra="static">
 			<path>${themePath}/_viewgame/flipperrail/fond.jpg</path>
 			<pos>0 0</pos>
 			<size>1 1</size>
@@ -53,14 +53,14 @@
 			<zIndex>7</zIndex>
 			<path>{system:random:video}</path>
 		</video>
-		<image name="voile" extra="true">
+		<image name="voile" extra="static">
 			<path>${themePath}/_viewgame/flipperrail/voile.png</path>
 			<pos>0 0</pos>
 			<size>1 1</size>
 			<linearSmooth>true</linearSmooth>
 			<zIndex>10</zIndex>
 		</image>
-		<image name="rail" extra="true">
+		<image name="rail" extra="static">
 			<visible ifSubset="flipperrail_rail:arche">false</visible>
 			<path>${themePath}/_viewgame/flipperrail/rail.png</path>
 			<pos>0 0.6927</pos>
@@ -68,7 +68,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>20</zIndex>
 		</image>
-		<image name="archefond" extra="true">
+		<image name="archefond" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_rail:arche">true</visible>
 			<path>${themePath}/_viewgame/flipperrail/arche_fond.png</path>
@@ -77,7 +77,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>20</zIndex>
 		</image>
-		<image name="archeaccent" extra="true">
+		<image name="archeaccent" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_rail:arche">true</visible>
 			<path>${themePath}/_viewgame/flipperrail/arche_accent_gris.png</path>
@@ -95,7 +95,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>21</zIndex>
 		</image>
-		<image name="moyeu" extra="true">
+		<image name="moyeu" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_rail:arche">true</visible>
 			<path>${themePath}/_viewgame/flipperrail/moyeu.png</path>
@@ -104,7 +104,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>22</zIndex>
 		</image>
-		<image name="dmdcadre" extra="true">
+		<image name="dmdcadre" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<path>${themePath}/_viewgame/flipperrail/dmd_cadre.png</path>
 			<pos>0.2222 0.7615</pos>
@@ -112,7 +112,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>30</zIndex>
 		</image>
-		<image name="dmdpoints" extra="true">
+		<image name="dmdpoints" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<path>${themePath}/_viewgame/flipperrail/blanc.png</path>
 			<pos>0.2352 0.7688</pos>
@@ -151,7 +151,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>32</zIndex>
 		</text>
-		<image name="dmdgrille" extra="true">
+		<image name="dmdgrille" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<path>${themePath}/_viewgame/flipperrail/dmd_grille.png</path>
 			<pos>0.2352 0.7688</pos>
@@ -159,7 +159,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>33</zIndex>
 		</image>
-		<image name="plaquetitre" extra="true">
+		<image name="plaquetitre" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<path>${themePath}/_viewgame/flipperrail/plaque_titre.png</path>
@@ -184,7 +184,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>32</zIndex>
 		</text>
-		<image name="plaquefab" extra="true">
+		<image name="plaquefab" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<path>${themePath}/_viewgame/flipperrail/plaque_petite.png</path>
@@ -209,7 +209,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>32</zIndex>
 		</text>
-		<image name="plaqueannee" extra="true">
+		<image name="plaqueannee" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<path>${themePath}/_viewgame/flipperrail/plaque_petite.png</path>
@@ -343,7 +343,7 @@
 				</image>
 			</itemTemplate>
 		</carousel>
-		<image name="cartegauche" extra="true">
+		<image name="cartegauche" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<path>${themePath}/_viewgame/flipperrail/carte.png</path>
 			<pos>0.0204 0.9406</pos>
@@ -351,7 +351,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>45</zIndex>
 		</image>
-		<text name="cartegauchetitre" extra="true">
+		<text name="cartegauchetitre" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<text>INFOS</text>
 			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
@@ -366,7 +366,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>46</zIndex>
 		</text>
-		<text name="cartegauchelib0" extra="true">
+		<text name="cartegauchelib0" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<text>Games</text>
 			<text lang="fr">Jeux</text>
@@ -398,7 +398,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>46</zIndex>
 		</text>
-		<text name="cartegauchelib1" extra="true">
+		<text name="cartegauchelib1" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<text>Played</text>
 			<text lang="fr">Joués</text>
@@ -430,7 +430,7 @@
 			<color>1A1612</color>
 			<size>0.1389 0.03</size>
 		</text>
-		<image name="cartegauchepl" extra="true">
+		<image name="cartegauchepl" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<path>${themePath}/_viewgame/flipperrail/plaque_coin.png</path>
@@ -439,7 +439,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>45</zIndex>
 		</image>
-		<text name="cartegauchepltitre" extra="true">
+		<text name="cartegauchepltitre" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<text>INFOS</text>
@@ -455,7 +455,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>46</zIndex>
 		</text>
-		<text name="cartegauchepllib0" extra="true">
+		<text name="cartegauchepllib0" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<text>Games</text>
@@ -489,7 +489,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>46</zIndex>
 		</text>
-		<text name="cartegauchepllib1" extra="true">
+		<text name="cartegauchepllib1" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<text>Played</text>
@@ -523,7 +523,7 @@
 			<color>4FD8FF</color>
 			<size>0.1389 0.03</size>
 		</text>
-		<image name="cartedroite" extra="true">
+		<image name="cartedroite" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<path>${themePath}/_viewgame/flipperrail/carte.png</path>
 			<pos>0.7296 0.9406</pos>
@@ -531,7 +531,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>45</zIndex>
 		</image>
-		<text name="cartedroitetitre" extra="true">
+		<text name="cartedroitetitre" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<text>STATS</text>
 			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BlackItalic.ttf</fontPath>
@@ -546,7 +546,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>46</zIndex>
 		</text>
-		<text name="cartedroitelib0" extra="true">
+		<text name="cartedroitelib0" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<text>Favorites</text>
 			<text lang="fr">Favoris</text>
@@ -578,7 +578,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>46</zIndex>
 		</text>
-		<text name="cartedroitelib1" extra="true">
+		<text name="cartedroitelib1" extra="static">
 			<visible ifSubset="flipperrail_infos:plaques">false</visible>
 			<text>${statsderniere}</text>
 			<fontPath>${themePath}/_viewgame/arcadetate4/fonts/RobotoCondensed-BoldItalic.ttf</fontPath>
@@ -608,7 +608,7 @@
 			<color>1A1612</color>
 			<size>0.1389 0.03</size>
 		</text>
-		<image name="cartedroitepl" extra="true">
+		<image name="cartedroitepl" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<path>${themePath}/_viewgame/flipperrail/plaque_coin.png</path>
@@ -617,7 +617,7 @@
 			<linearSmooth>true</linearSmooth>
 			<zIndex>45</zIndex>
 		</image>
-		<text name="cartedroitepltitre" extra="true">
+		<text name="cartedroitepltitre" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<text>STATS</text>
@@ -633,7 +633,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>46</zIndex>
 		</text>
-		<text name="cartedroitepllib0" extra="true">
+		<text name="cartedroitepllib0" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<text>Favorites</text>
@@ -667,7 +667,7 @@
 			<multiLine>false</multiLine>
 			<zIndex>46</zIndex>
 		</text>
-		<text name="cartedroitepllib1" extra="true">
+		<text name="cartedroitepllib1" extra="static">
 			<visible>false</visible>
 			<visible ifSubset="flipperrail_infos:plaques">true</visible>
 			<text>${statsderniere}</text>
