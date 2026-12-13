@@ -47,6 +47,7 @@
 		<include name="nesicaxlivetate" displayName="${systviewnesicatate}">${themePath}/_viewsyst/nesicaxlivetate.xml</include>
 		<include name="arcadetate" displayName="${systviewarcadetate}">${themePath}/_viewsyst/arcadetate.xml</include>
 		<include name="flipperrail" displayName="${systviewflipperrail}">${themePath}/_viewsyst/flipperrail.xml</include>
+		<include name="flipperbatteurs" displayName="${systviewflipperbatteurs}">${themePath}/_viewsyst/flipperbatteurs.xml</include>
 		<include name="nesicaxlive" displayName="${systviewnesica}">${themePath}/_viewsyst/nesicaxlive.xml</include>
 	</subset>
 	<!-- ################################################################################# -->
