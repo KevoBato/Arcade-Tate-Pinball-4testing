@@ -40,13 +40,12 @@
 			<clipRect>0.0278 0.0104 0.9444 0.6833</clipRect>
 		</image>
 		<video name="playfieldvideo" extra="true">
+			<pos>0.0278 0.0104</pos>
+			<size>0.9444 0.6833</size>
 			<delay>0</delay>
 			<effect>none</effect>
 			<zIndex>6</zIndex>
 			<path>{system:random:video}</path>
-			<pos>0.5000 0.3521</pos>
-			<origin>0.5 0.5</origin>
-			<maxSize>0.9444 0.6833</maxSize>
 		</video>
 		<image name="cadre" extra="static">
 			<path>${themePath}/_viewgame/flipperbatteurs/cadre.png</path>
